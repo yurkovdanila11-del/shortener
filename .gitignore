@@ -1,0 +1,16 @@
+# Бинарники и артефакты сборки
+/bin/
+/shortener
+*.exe
+*.test
+*.out
+coverage.*
+
+# Локальные файлы
+cookies.txt
+.env
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
